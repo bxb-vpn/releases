@@ -419,8 +419,15 @@ body {
 }
 
 .tab-panels { display: grid; }
-.tab-panel { grid-area: 1 / 1; }
-.tab-panel[hidden] { content-visibility: hidden; }
+.tab-panel { grid-area: 1 / 1; position: relative; z-index: 1; }
+.tab-panel[hidden] {
+  content-visibility: hidden;
+  pointer-events: none;
+  visibility: hidden;
+  block-size: 0;
+  overflow: hidden;
+  z-index: 0;
+}
 
 /* ── Platform Download Card ── */
 .plat-card {

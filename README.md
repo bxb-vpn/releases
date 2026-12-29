@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://982550140.xyz/"><img src="https://img.shields.io/badge/🌐_پورتال_رسمی-982550140.xyz-dc182c?style=for-the-badge" alt="Official Portal"></a>
-  <a href="https://github.com/bxb-vpn/releases/releases/latest"><img src="https://img.shields.io/badge/🪟_Windows-v4.3_Live-0b8a60?style=for-the-badge" alt="Windows Latest"></a>
+  <a href="https://github.com/bxb-vpn/releases/releases/latest"><img src="https://img.shields.io/badge/🪟_Windows-v4.4_Live-0b8a60?style=for-the-badge" alt="Windows Latest"></a>
   <img src="https://img.shields.io/badge/🤖_Android-Arm64_Unified-28313e?style=for-the-badge" alt="Android">
   <a href="https://t.me/BXBVPN"><img src="https://img.shields.io/badge/✈️_Channel-@BXBVPN-1f2937?style=for-the-badge" alt="Telegram Channel"></a>
   <a href="https://t.me/BXBVPNbot"><img src="https://img.shields.io/badge/🤖_Bot-@BXBVPNbot-dc182c?style=for-the-badge" alt="Telegram Bot"></a>
@@ -26,7 +26,7 @@
 
 | سیستم‌عامل | وضعیت فعلی | ساختار و سازگاری | لینک دسترسی |
 | :--- | :---: | :--- | :--- |
-| 🪟 **ویندوز (Windows)** | 🟢 **پایدار (v4.3)** | Windows 10 & 11 (۶۴ بیتی) — نصاب ۱۰۰٪ بومی MSVC C++ | [دانلود آخرین نسخه](https://github.com/bxb-vpn/releases/releases/latest) · [پورتال مستقیم](https://982550140.xyz/#downloads) |
+| 🪟 **ویندوز (Windows)** | 🟢 **پایدار (v4.4)** | Windows 10 & 11 (۶۴ بیتی) — نصاب رسمی استاندارد MSI (۰ هشدار در VirusTotal) | [دانلود آخرین نسخه](https://github.com/bxb-vpn/releases/releases/latest) · [پورتال مستقیم](https://982550140.xyz/#downloads) |
 | 🤖 **اندروید (Android)** | 🟡 **در آستانه انتشار یکپارچه** | Android 8.0+ (`arm64-v8a`) — امضاشده با RSA-4096 + مخزن F-Droid | [اطلاع‌رسانی فوری در @BXBVPN](https://t.me/BXBVPN) |
 | 🐧 **لینوکس (Linux)** | ⚪ **به‌زودی** | AppImage / DEB (`x64`) — ساختار آماده انتشار | [نقشه راه در پورتال](https://982550140.xyz/#downloads) |
 | 🍎 **مک‌او‌اس (macOS)** | ⚪ **در نقشه راه** | Universal DMG (Apple Silicon & Intel) | [نقشه راه در پورتال](https://982550140.xyz/#downloads) |

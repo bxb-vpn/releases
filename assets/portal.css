@@ -794,6 +794,10 @@ footer {
   .emblem-card { order: -1; flex-direction: row; text-align: start; padding: 18px; }
   .emblem-logo { width: 92px; height: 92px; }
 }
+@media (max-width: 720px) {
+  .tabs-bar { grid-template-columns: 1fr; overflow-x: visible; gap: 8px; }
+  .tab-btn { padding: 12px 15px; min-block-size: 52px; }
+}
 @media (max-width: 640px) {
   .nav-links { display: none; }
   .emblem-card { flex-direction: column; text-align: center; }
@@ -801,5 +805,6 @@ footer {
 @media (prefers-reduced-motion: reduce) {
   .btn-crimson, .btn-download, .flag-card, .mirror-btn, .tip { transition: none; }
 }
+.nowrap-ltr { direction: ltr; unicode-bidi: isolate; white-space: nowrap; display: inline-block; }
 html[dir="ltr"] body { font-family: var(--font-en); }
 html[dir="ltr"] .hero h1 { letter-spacing: -.025em; }

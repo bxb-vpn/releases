@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://982550140.xyz/"><img src="https://img.shields.io/badge/🌐_پورتال_رسمی-982550140.xyz-dc182c?style=for-the-badge" alt="Official Portal"></a>
-  <a href="https://github.com/bxb-vpn/releases/releases/latest"><img src="https://img.shields.io/badge/🪟_Windows-v4.6_Live-0b8a60?style=for-the-badge" alt="Windows Latest"></a>
+  <a href="https://github.com/bxb-vpn/releases/releases/latest"><img src="https://img.shields.io/badge/🪟_Windows-v4.7_Live-0b8a60?style=for-the-badge" alt="Windows Latest"></a>
   <img src="https://img.shields.io/badge/🤖_Android-Arm64_Unified-28313e?style=for-the-badge" alt="Android">
   <a href="https://t.me/BXBVPN"><img src="https://img.shields.io/badge/✈️_Channel-@BXBVPN-1f2937?style=for-the-badge" alt="Telegram Channel"></a>
   <a href="https://t.me/BXBVPNbot"><img src="https://img.shields.io/badge/🤖_Bot-@BXBVPNbot-dc182c?style=for-the-badge" alt="Telegram Bot"></a>
@@ -26,7 +26,7 @@
 
 | سیستم‌عامل | وضعیت فعلی | ساختار و سازگاری | لینک دسترسی |
 | :--- | :---: | :--- | :--- |
-| 🪟 **ویندوز (Windows)** | 🟢 **پایدار (v4.6)** | Windows 10 & 11 (۶۴ بیتی) — نصاب بومی استاندارد MSI 5.0 (۰ هشدار VirusTotal و ۰ ریسک بالا OPSWAT) | [دانلود از سایت رسمی گیتهاب](https://github.com/bxb-vpn/releases/releases/latest) · [پورتال رسمی](https://982550140.xyz/#downloads) |
+| 🪟 **ویندوز (Windows)** | 🟢 **پایدار (v4.7)** | Windows 10 & 11 (۶۴ بیتی) — نصاب بومی استاندارد MSI 5.0 (۰ هشدار VirusTotal و ۰ ریسک بالا OPSWAT) | [دانلود از سایت رسمی گیتهاب](https://github.com/bxb-vpn/releases/releases/latest) · [پورتال رسمی](https://982550140.xyz/#downloads) |
 | 🤖 **اندروید (Android)** | 🟡 **در آستانه انتشار یکپارچه** | Android 8.0+ (`arm64-v8a`) — امضاشده با RSA-4096 + مخزن F-Droid | [اطلاع‌رسانی فوری در @BXBVPN](https://t.me/BXBVPN) |
 | 🐧 **لینوکس (Linux)** | ⚪ **به‌زودی** | AppImage / DEB (`x64`) — ساختار آماده انتشار | [نقشه راه در پورتال](https://982550140.xyz/#downloads) |
 | 🍎 **مک‌او‌اس (macOS)** | ⚪ **در نقشه راه** | Universal DMG (Apple Silicon & Intel) | [نقشه راه در پورتال](https://982550140.xyz/#downloads) |
@@ -77,10 +77,10 @@
 
 ```powershell
 # برای فایل دانلودشده از سایت رسمی گیتهاب یا مگا:
-Get-FileHash ".\BXB-VPN-Windows-4.6.msi" -Algorithm SHA256
+Get-FileHash ".\BXB-VPN-Windows-4.7.msi" -Algorithm SHA256
 
 # برای فایل دانلودشده از سرور کلودفلر یا گوگل درایو:
-Get-FileHash ".\BXB-VPN for Windows - ver 4.6.msi" -Algorithm SHA256
+Get-FileHash ".\BXB-VPN for Windows - ver 4.7.msi" -Algorithm SHA256
 ```
 
 ---
@@ -90,10 +90,10 @@ Get-FileHash ".\BXB-VPN for Windows - ver 4.6.msi" -Algorithm SHA256
 **BXB VPN** delivers a high-craft, native Windows & Android VPN ecosystem engineered for maximum stability, zero-byte local bypass, and hardware-backed privacy.
 
 - **Official Direct Portal (No VPN Required):** https://982550140.xyz/?lang=en
-- **Windows (x64 — Live v4.6):** Native Flutter + Go core + official WiX v5 Microsoft Windows Installer (`.msi`, **0/70 VirusTotal clean**, `DPAPI` vault, zero runtime deps, zero conflicts with other VPNs).
+- **Windows (x64 — Live v4.7):** Native Flutter + Go core + official WiX v5 Microsoft Windows Installer (`.msi`, **0/70 VirusTotal clean**, authenticated local vault, zero runtime deps, zero conflicts with other VPNs).
 - **Android (`arm64-v8a` — Unified Release Upcoming):** Smart 500+ local app bypass, unified in-app store, RSA-4096 signed APK, self-hosted F-Droid & Obtainium support.
 - **Linux / macOS / iOS:** Extensible roadmap slots ready in the official release catalog.
-- **Flagship Pillars:** `BXB-Auto` multi-path failover • True 0-Byte Iran-Direct • Strict Zero-Log + `DPAPI` • AI & Streaming clean routes • Official MSI installer (0/70 VirusTotal clean) • Ad/Malware/Adult (+18) Shield & IP-Leak Guard.
+- **Flagship Pillars:** `BXB-Auto` multi-path failover • True 0-Byte Iran-Direct • Strict Zero-Log + authenticated local vault • AI & Streaming clean routes • Official MSI installer (0/70 VirusTotal clean) • Ad/Malware/Adult (+18) Shield & IP-Leak Guard.
 - **Official Channels:** Telegram Channel [@BXBVPN](https://t.me/BXBVPN) • Telegram Bot & 24/7 AI Support [@BXBVPNbot](https://t.me/BXBVPNbot)
 
 ---

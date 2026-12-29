@@ -16,7 +16,7 @@
 
 # 🛡️ مرکز رسمی انتشار نسخه‌های تاییدشده BXB VPN
 
-این مخزن رسمی، مرجع انتشار فایل‌های نصبی تاییدشده و کدهای اصالت **`SHA-256`** برای اپلیکیشن‌های **BXB VPN** است. تمامی نسخه‌ها به‌صورت هم‌زمان روی **۵ آینه مستقل و ضدقطعی** (پورتال مستقیم بدون فیلترشکن، گیت‌هاب، گوگل درایو، مگا و کانال تلگرام) منتشر و راستی‌آزمایی می‌شوند.
+این مخزن رسمی، مرجع انتشار فایل‌های نصبی تاییدشده و کدهای اصالت **`SHA-256`** برای اپلیکیشن‌های **BXB VPN** است. تمامی نسخه‌ها به‌صورت هم‌زمان روی **۵ منبع مستقل دانلود** (سایت رسمی گیتهاب، سرور کلودفلر، گوگل درایو، مگا و کانال تلگرام) منتشر و راستی‌آزمایی می‌شوند.
 
 > 🌐 **دانلود مستقیم پرسرعت (بدون نیاز به فیلترشکن):** [https://982550140.xyz](https://982550140.xyz/)
 
@@ -26,7 +26,7 @@
 
 | سیستم‌عامل | وضعیت فعلی | ساختار و سازگاری | لینک دسترسی |
 | :--- | :---: | :--- | :--- |
-| 🪟 **ویندوز (Windows)** | 🟢 **پایدار (v4.4)** | Windows 10 & 11 (۶۴ بیتی) — نصاب رسمی استاندارد MSI (۰ هشدار در VirusTotal) | [دانلود آخرین نسخه](https://github.com/bxb-vpn/releases/releases/latest) · [پورتال مستقیم](https://982550140.xyz/#downloads) |
+| 🪟 **ویندوز (Windows)** | 🟢 **پایدار (v4.4)** | Windows 10 & 11 (۶۴ بیتی) — نصاب رسمی استاندارد MSI (۰ هشدار در VirusTotal) | [دانلود از سایت رسمی گیتهاب](https://github.com/bxb-vpn/releases/releases/latest) · [پورتال رسمی](https://982550140.xyz/#downloads) |
 | 🤖 **اندروید (Android)** | 🟡 **در آستانه انتشار یکپارچه** | Android 8.0+ (`arm64-v8a`) — امضاشده با RSA-4096 + مخزن F-Droid | [اطلاع‌رسانی فوری در @BXBVPN](https://t.me/BXBVPN) |
 | 🐧 **لینوکس (Linux)** | ⚪ **به‌زودی** | AppImage / DEB (`x64`) — ساختار آماده انتشار | [نقشه راه در پورتال](https://982550140.xyz/#downloads) |
 | 🍎 **مک‌او‌اس (macOS)** | ⚪ **در نقشه راه** | Universal DMG (Apple Silicon & Intel) | [نقشه راه در پورتال](https://982550140.xyz/#downloads) |
@@ -48,8 +48,8 @@
 ۴. **🧠 ترافیک پاک و پایدار ویژه هوش مصنوعی و استریم**
    اتصال روان و بدون چالش به ChatGPT، Gemini، کلود، YouTube، تلگرام و اینستاگرام بدون خطاهای مکرر تغییر IP و محدودیت.
 
-۵. **🪶 اپلیکیشن ۱۰۰٪ بومی با نصاب پاک `MSVC C++`**
-   مصرف CPU فوق‌العاده کم، پورت و TUN پویا بدون هیچ تداخلی با V2Ray و سایر VPNها، همراه با نصب‌کننده و حذف‌کننده استاندارد با حداقل حساسیت آنتی‌ویروس.
+۵. **🪶 اپلیکیشن ۱۰۰٪ بومی با نصاب رسمی استاندارد `MSI`**
+   مصرف CPU فوق‌العاده کم، پورت و TUN پویا بدون هیچ تداخلی با V2Ray و سایر VPNها، بسته‌بندی‌شده با استاندارد رسمی Microsoft Windows Installer (MSI) و **۰ هشدار در VirusTotal**.
 
 ۶. **🛡️ سپر چندلایه مسدودساز تبلیغات، بدافزار، +18 و ضدنشت IP**
    فیلترینگ محلی تبلیغات، ردیاب و بدافزار، مسدودساز دولایه اختیاری محتوای بزرگسالان (`+18`) با DNS امن و پایش دوره‌ای عدم نشت آی‌پی واقعی.
@@ -65,7 +65,7 @@
 - 🛍️ **فروشگاه بدون فیلتر و هویت مستقل `BXAP`:** خرید، تمدید و بررسی هوشمند رسید داخل برنامه بدون نیاز به تلگرام، ترافیک اضطراری ۱۰۰ مگ تلگرام و همگام‌سازی ۲ کلیکی اختیاری.
 - 🤖 **پشتیبان هوشمند ۲۴/۷، تیکت و پورسانت دائمی:** پاسخ‌گویی آنی هوش مصنوعی، تیکت تخصصی، پاداش نظرات در «صدای شما» و پورسانت ۲۰٪ خرید اول + ۱۰٪ تمدیدها.
 - ⚡ **تست رایگان واقعی و سرویس ایران‌اکسز (`ir20`):** اکانت تست ۲ گیگ / ۷ روزه برای کاربران جدید و سرویس اختصاصی با آی‌پی ایران (`ir20`) ویژه ایرانیان خارج از کشور.
-- 🧹 **حذف بدون ردپا، ریست کارخانه‌ای و آپدیت ۵ آینه‌ای:** بازگردانی کامل تنظیمات شبکه ویندوز در حذف، گزینه ریست کارخانه‌ای (`Clear Data`) و دریافت آپدیت‌ها از ۵ آینه مستقل با تایید `SHA-256`.
+- 🧹 **حذف بدون ردپا، ریست کارخانه‌ای و آپدیت چندمنبعی:** بازگردانی کامل تنظیمات شبکه ویندوز در حذف، گزینه ریست کارخانه‌ای (`Clear Data`) و دریافت آپدیت‌ها از ۵ منبع مستقل دانلود با تایید `SHA-256`.
 
 ---
 
@@ -76,11 +76,11 @@
 </div>
 
 ```powershell
-# برای فایل دانلودشده از گیت‌هاب:
-Get-FileHash ".\BXB-VPN-Windows-4.3.exe" -Algorithm SHA256
+# برای فایل دانلودشده از سایت رسمی گیتهاب یا مگا:
+Get-FileHash ".\BXB-VPN-Windows-4.4.msi" -Algorithm SHA256
 
-# برای فایل دانلودشده از پورتال مستقیم (982550140.xyz):
-Get-FileHash ".\BXB-VPN for Windows - ver 4.3.exe" -Algorithm SHA256
+# برای فایل دانلودشده از سرور کلودفلر یا گوگل درایو:
+Get-FileHash ".\BXB-VPN for Windows - ver 4.4.msi" -Algorithm SHA256
 ```
 
 ---
@@ -90,10 +90,10 @@ Get-FileHash ".\BXB-VPN for Windows - ver 4.3.exe" -Algorithm SHA256
 **BXB VPN** delivers a high-craft, native Windows & Android VPN ecosystem engineered for maximum stability, zero-byte local bypass, and hardware-backed privacy.
 
 - **Official Direct Portal (No VPN Required):** https://982550140.xyz/?lang=en
-- **Windows (x64 — Live v4.3):** Native Flutter + Go core + MSVC C++ clean installer (`DPAPI` vault, zero runtime deps, zero conflicts with other VPNs).
+- **Windows (x64 — Live v4.4):** Native Flutter + Go core + official WiX v5 Microsoft Windows Installer (`.msi`, **0/70 VirusTotal clean**, `DPAPI` vault, zero runtime deps, zero conflicts with other VPNs).
 - **Android (`arm64-v8a` — Unified Release Upcoming):** Smart 500+ local app bypass, unified in-app store, RSA-4096 signed APK, self-hosted F-Droid & Obtainium support.
 - **Linux / macOS / iOS:** Extensible roadmap slots ready in the official release catalog.
-- **Flagship Pillars:** `BXB-Auto` multi-path failover • True 0-Byte Iran-Direct • Strict Zero-Log + `DPAPI` • AI & Streaming clean routes • Native MSVC C++ installer • Ad/Malware/Adult (+18) Shield & IP-Leak Guard.
+- **Flagship Pillars:** `BXB-Auto` multi-path failover • True 0-Byte Iran-Direct • Strict Zero-Log + `DPAPI` • AI & Streaming clean routes • Official MSI installer (0/70 VirusTotal clean) • Ad/Malware/Adult (+18) Shield & IP-Leak Guard.
 - **Official Channels:** Telegram Channel [@BXBVPN](https://t.me/BXBVPN) • Telegram Bot & 24/7 AI Support [@BXBVPNbot](https://t.me/BXBVPNbot)
 
 ---
